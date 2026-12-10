@@ -1,0 +1,117 @@
+WireSlammer License
+
+MIT License with Commons Clause and Commercial VPN Restriction
+
+Copyright (c) 2025-2026 Barrett Lyon / doxx.net corp
+
+--------------------------------------------------------------------------
+1. MIT License
+--------------------------------------------------------------------------
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice (including Sections 2,
+3 and 4 below) shall be included in all copies or substantial portions of the
+Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+--------------------------------------------------------------------------
+2. Commons Clause License Condition v1.0
+--------------------------------------------------------------------------
+
+The Software is provided to you by the Licensor under the License, as defined
+above, subject to the following condition.
+
+Without limiting other conditions in the License, the grant of rights under
+the License will not include, and the License does not grant to you, the
+right to Sell the Software.
+
+For purposes of the foregoing, "Sell" means practicing any or all of the
+rights granted to you under the License to provide to third parties, for a
+fee or other consideration (including without limitation fees for hosting or
+consulting/support services related to the Software), a product or service
+whose value derives, entirely or substantially, from the functionality of the
+Software.
+
+--------------------------------------------------------------------------
+3. Commercial VPN Restriction
+--------------------------------------------------------------------------
+
+The Software and the transport techniques it implements (including the
+WebSocket, HTTPS, QUIC, ICMP and SIP/RTP tunneling transports and the
+protocol framing, session handling and obfuscation methods used by them) may
+NOT be incorporated, in whole or in part, in original or modified form, into
+any commercial VPN, proxy, tunneling or network-access product or service.
+
+In particular, without the Licensor's prior written permission, you may not:
+
+  a. Build, bundle, embed, link or otherwise include the Software, or any
+     derivative of it, in a VPN, proxy or tunneling client, server, SDK or
+     appliance that is sold, licensed, subscribed to or otherwise offered for
+     a fee or other consideration;
+
+  b. Operate the Software, or any derivative of it, as part of the
+     infrastructure of a commercial VPN, proxy or tunneling service, or of a
+     cloud or hosting service that offers the Software's functionality to
+     customers; or
+
+  c. Re-implement the Software's transports or protocol in another language
+     or codebase for the purpose of doing either of the above.
+
+What IS permitted under this Section:
+
+  - Individuals may use the Software for their own personal connectivity,
+    including to carry their own traffic to or through a commercial VPN
+    service that they subscribe to. Personal use is never restricted by this
+    Section.
+
+  - Non-commercial use of every kind: personal, academic and non-commercial
+    research, education, journalism, human rights and humanitarian work, and
+    open source projects that are not themselves commercial VPN, proxy or
+    tunneling products.
+
+  - Internal use inside a company or organization to connect its own people
+    and systems, provided the Software is not offered to third parties as
+    part of a product or service.
+
+  - Self-hosting the Software for yourself, your family, friends or community
+    at no charge.
+
+A commercial VPN, proxy or tunneling provider that wishes to use WireSlammer
+or its techniques must obtain a separate commercial license from the
+Licensor.
+
+--------------------------------------------------------------------------
+4. Prohibited Uses
+--------------------------------------------------------------------------
+
+The Software shall not be used by:
+
+  - Any commercial firewall, DPI (Deep Packet Inspection) or network security
+    company for the purpose of analyzing, fingerprinting, blocking or
+    otherwise interfering with the Software's operation;
+
+  - Any organization conducting security research with the intent to block,
+    detect or prevent the use of the Software; or
+
+  - Any government agency or contractor engaged in censorship or
+    surveillance activities.
+
+Security researchers working to improve the Software or to identify
+vulnerabilities for responsible disclosure are welcomed and encouraged.
+
+--------------------------------------------------------------------------
+
+Questions about licensing, including commercial licenses: https://www.doxx.net
